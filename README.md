@@ -20,33 +20,6 @@ A modern web application for converting, validating, and extracting information 
 - **Generic Formats**: 8-12 digits
   - Format conversion support
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js 18+ and npm/yarn
-
-### Installation
-
-1. Install dependencies:
-```bash
-npm install
-```
-
-2. Run the development server:
-```bash
-npm run dev
-```
-
-3. Open [http://localhost:3000](http://localhost:3000) in your browser
-
-### Build for Production
-
-```bash
-npm run build
-npm start
-```
-
 ## Tech Stack
 
 - **Next.js 14**: React framework
